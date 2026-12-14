@@ -1,5 +1,0 @@
-{
-  "name": "3D 方塊龍衝刺 Voxel Rex Dash",
-  "description": "原創 Three.js 3D 方塊恐龍無盡跑酷：三跑道切換、跳躍下蹲、每 10 秒自動加速與金幣方塊收集。",
-  "requestFramePermissions": []
-}
